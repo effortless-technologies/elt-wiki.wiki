@@ -1,1 +1,3 @@
-Effortless Technologies Wiki
+The Effortless Technologies github wiki is the place for all developers to begin their journey into the Effortless Technologies ecosystem. Effortless Technologies currently is compose of the following technologies...
+
+All development follows the same set of practices. Please visit the (workflow)[/todo] and the (pipeline)[/todo] pages to find all information regarding development. 
