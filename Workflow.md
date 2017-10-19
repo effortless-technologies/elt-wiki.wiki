@@ -85,7 +85,7 @@ For example..
 *This PR will "Implement an LED to indicate power in"*
 
 **Create Pull Request**
-![Create Pull Request](create-pr.png)
+![Create Pull Request](https://doc-10-7c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/a3g0mlv1nbdvbh9gjs2u0ci4rbucoe52/1508436000000/09853719915843817176/*/0B4FIEWBmm24pMUgtbVQ3aW5LYnc)
 
 ### Merge branch with master
 Here, we are basically combining our changes from the 'feature branch' to our 'master branch'
