@@ -1,7 +1,5 @@
 #### Pivotal Tracker
-Pivotal Tracker is the software that is responsible for managing the development of a product.
-In a perfect world, the product team and the engineering team would only have to communicate
-through software like this to develop an entire product.
+Pivotal Tracker is the software tool that is responsible for managing the development of a product.
 
 #### Pull Request Model
 When a feature is requested, make a new branch to implement the feature based off master.
