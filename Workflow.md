@@ -64,7 +64,7 @@ Common coding practices will have other engineers review the code, and test the 
 to confirm that it works.
 
 **Go to branches, button named 'Branch' located near the middle of the following screenshot.**
-![Find Github Branch](find-branch.png)
+![Find Github Branch](https://doc-10-7c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/7gbk27nod11e9bdolf38g1qu8h2g773r/1508436000000/09853719915843817176/*/0B4FIEWBmm24peUc4WERMam1pTnc)
 
 **Open Pull Request**
 ![Pull Request](click-pull-request.png)
