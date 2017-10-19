@@ -1,5 +1,3 @@
-# Workflow
-
 #### Pivotal Tracker
 Pivotal Tracker is the software that is responsible for managing the development of a product.
 In a perfect world, the product team and the engineering team would only have to communicate
