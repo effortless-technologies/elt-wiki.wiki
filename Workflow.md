@@ -100,7 +100,7 @@ Here, we are basically combining our changes from the 'feature branch' to our 'm
 
 ### Finishing up
 **Click on `Finished` on the Pivotal Tracker user story**
-![Finish Story](finish-story.png)
+![Finish Story](https://doc-14-7c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/i893as15507e5f1a6g0jcbmidp9ia2s3/1508436000000/09853719915843817176/*/0B4FIEWBmm24pVVo0TEZkSVY5dVE)
 
 **Click on `Deliver` on the Pivotal Tracker user story**
 ![Delivery Story](https://doc-0g-7c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/soqjchplq56voesn0ihl7cv4gcguvkau/1508436000000/09853719915843817176/*/0B4FIEWBmm24pd1A5ZFJvWklINGc)
