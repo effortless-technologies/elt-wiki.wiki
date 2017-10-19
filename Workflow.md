@@ -103,7 +103,7 @@ Here, we are basically combining our changes from the 'feature branch' to our 'm
 ![Finish Story](finish-story.png)
 
 **Click on `Deliver` on the Pivotal Tracker user story**
-![Delivery Story](deliver-story.png)
+![Delivery Story](https://doc-0g-7c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/soqjchplq56voesn0ihl7cv4gcguvkau/1508436000000/09853719915843817176/*/0B4FIEWBmm24pd1A5ZFJvWklINGc)
 
 Remember to checkout master and pull down newly merged changes when beginning
 a new feature.
