@@ -11,7 +11,7 @@ Each pull request should represent a feature created in a Pivotal Tracker user s
 
 ## Instructions
 ### Start a Pivotal Tracker user story
-![Start Story](start-story.png)
+![Start Story](https://doc-0o-7c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/isf44v4n25rnqerc61d4rmefsiifd712/1508436000000/09853719915843817176/*/0B4FIEWBmm24pNHFjaWJwa3FhUmM)
 
 ### Create a git branch for that particular story
 ```
