@@ -7,7 +7,9 @@ Here is the place where all the information required to understand deployment pi
 Our pipeline current looks like this:
 
 ----------
+
 **Github** -> **Travis** -> **Kubernetes** -> **Google Cloud Engine**
+
 ----------
 
 The above more or less explains the flow of source code. However, Travis is the system that controls the entire process, more or less speaking with Github, Kubernetes, and Google Cloud Engine
