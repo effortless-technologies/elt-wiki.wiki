@@ -1,8 +1,7 @@
 Here is the place where all the information required to understand deployment pipelines within our system. Currently, all repos use the same pipeline.
 
 ## Dependencies
-[Github](https://help.github.com/) | [Travis](https://docs.travis-ci.com/) | [Kubernetes]
-(https://kubernetes.io/docs/home/) | [Google Container Engine](https://cloud.google.com/container-engine/docs/)
+[Github](https://help.github.com/) | [Travis](https://docs.travis-ci.com/) | [Kubernetes](https://kubernetes.io/docs/home/) | [Google Container Engine](https://cloud.google.com/container-engine/docs/)
 
 ## Architecture
 Our pipeline current looks like this:
