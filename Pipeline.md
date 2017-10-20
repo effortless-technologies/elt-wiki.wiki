@@ -13,6 +13,9 @@ The above more or less explains the flow of source code. However, Travis is the 
 ### Github
 From an engineers stand point, source code flows from Github into the rest of the pipeline. The engineer doesn't have to use Github any different to leverage CI, the process of taking the code and putting it into the pipeline is automated.
 
+### Docker
+Docker is a system in which allows an engineer to *containerize* an application. This allows one to push a *Image* to a *Cluster*. Clusters can live anywhere, on any OS, and run any code. The power Docker lies in this, which allows engineers to push an app around many environments without worry about cross-compatibility. It also allows for more efficient dependency management.
+
 ### Travis
 Travis, which is attached to a selected repository, will grab newly committed code, and import it into the Travis CI/CD system. It will then build the source code, run tests, ect. Basically, Travis does anything instructed by the `.travis.yml` file in the root of a repository. An example file, used in `elt-connect-api`, can be found [here](https://github.com/effortless-technologies/elt-connect-api/blob/pipeline/.travis.yml).
 
