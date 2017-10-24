@@ -2,4 +2,4 @@ When developing the UI components, which are entirely Wordpress right now, we mu
 
 After following the tutorial, one must change the DB settings in the `wp-admin.php` to the development settings. The development settings can be found [here](http://localhost:8888/MAMP/?language=English).(Pending that you kept the default ports when setting up the local environment)
 
-Next, create a user name and password. These credentials will be used for your local environment from now on.
+Next, create a user name and password. These credentials will be used for your local environment from now on. After making credentials, Wordpress will setup the DB.
