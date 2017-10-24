@@ -1,0 +1,1 @@
+When developing the UI components, which are entirely Wordpress right now, we must set up a local environment to make changes in parallel with API changes. To setup Wordpress locally, follow the instructions [here](https://skillcrush.com/2015/04/14/install-wordpress-mac/).
