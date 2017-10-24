@@ -26,7 +26,7 @@ Kubernetes is responsibly for orchestrating a cluster on a given web server. Sin
 Google Container Engine, also known as 'GKE', hosts *n* number of clusters for any purpose. A cluster is computing system that hosts containers, in our case, Docker containers. So, when Travis deploys, it authenticates to Google Cloud Engine, accesses the given project, accesses the given cluster, and then leverages kubernetes to actually push the Docker image to GKE.
 
 ### Slack
-To integrate the Travis build to post notifications with Slack, add the following line to the end of .travis.yml:
+To integrate the Travis build to post notifications with Slack, add the following line to the end of `.travis.yml`:
 
 ```
 notifications:
