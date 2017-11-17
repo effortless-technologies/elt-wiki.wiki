@@ -9,7 +9,7 @@ Each pull request should represent a feature created in a Pivotal Tracker user s
 
 ## Instructions
 ### Start a Pivotal Tracker user story
-![Start Story](https://doc-0o-7c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/isf44v4n25rnqerc61d4rmefsiifd712/1508436000000/09853719915843817176/*/0B4FIEWBmm24pNHFjaWJwa3FhUmM)
+![Start Story](https://image.ibb.co/duAW2m/start_story.png)
 
 ### Create a git branch for that particular story
 ```
@@ -62,10 +62,10 @@ Common coding practices will have other engineers review the code, and test the 
 to confirm that it works.
 
 **Go to branches, button named 'Branch' located near the middle of the following screenshot.**
-![Find Github Branch](https://doc-10-7c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/7gbk27nod11e9bdolf38g1qu8h2g773r/1508436000000/09853719915843817176/*/0B4FIEWBmm24peUc4WERMam1pTnc)
+![Find Github Branch](https://image.ibb.co/mUq9oR/find_branch.png)
 
 **Open Pull Request**
-![Pull Request](https://doc-0k-7c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/1cm4tkcfstfnc9egheroj4mh419bc914/1508436000000/09853719915843817176/*/0B4FIEWBmm24pbVV4UWRjajZ4Y1k)
+![Pull Request](https://image.ibb.co/buVyhm/click_pull_request.png)
 
 **Naming Convention**
 
@@ -83,25 +83,25 @@ For example..
 *This PR will "Implement an LED to indicate power in"*
 
 **Create Pull Request**
-![Create Pull Request](https://doc-10-7c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/a3g0mlv1nbdvbh9gjs2u0ci4rbucoe52/1508436000000/09853719915843817176/*/0B4FIEWBmm24pMUgtbVQ3aW5LYnc)
+![Create Pull Request](https://image.ibb.co/gQpPNm/create_pr.png)
 
 ### Merge branch with master
 Here, we are basically combining our changes from the 'feature branch' to our 'master branch'
 
 **Merge Pull Request**
-![Merge Pull Request](https://doc-08-7c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/qd33e90e0kj4fqktpok67hqacpq6t5c8/1508436000000/09853719915843817176/*/0B4FIEWBmm24peXhBWHFOXy1RUlU)
+![Merge Pull Request](https://image.ibb.co/crqaTR/merge_pr.png)
 
 **Confirm Merge**
-![Confirm Merge](https://doc-10-7c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/ojdgm249csobobge0ganrkjiqr7cms2b/1508436000000/09853719915843817176/*/0B4FIEWBmm24pa1drYXo2V0pOVEE)
+![Confirm Merge](https://image.ibb.co/cOE28R/confirm_merge.png)
 
 **Delete Branch**
 
 ### Finishing up
 **Click on `Finished` on the Pivotal Tracker user story**
-![Finish Story](https://doc-14-7c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/i893as15507e5f1a6g0jcbmidp9ia2s3/1508436000000/09853719915843817176/*/0B4FIEWBmm24pVVo0TEZkSVY5dVE)
+![Finish Story](https://image.ibb.co/fdLW2m/finish_story.png)
 
 **Click on `Deliver` on the Pivotal Tracker user story**
-![Delivery Story](https://doc-0g-7c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/soqjchplq56voesn0ihl7cv4gcguvkau/1508436000000/09853719915843817176/*/0B4FIEWBmm24pd1A5ZFJvWklINGc)
+![Delivery Story](https://image.ibb.co/bXgSa6/deliver_story.png)
 
 Remember to checkout master and pull down newly merged changes when beginning
 a new feature.
