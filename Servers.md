@@ -32,31 +32,31 @@ Now running the `kubectl proxy` command with verify the previous process worked 
 
 The controlling the kubernetes cluster is done via the `kubeclt` CLI. The same sort of control is also available when using the kubernetes dashboard found via the command `kubeclt proxy` as done above.
 
-##### Namespaces
+#### Namespaces
 
 Currently, all production server processes are in the `stage` namespace.
 
 *todo: document.. we are currently using the stage namespace for all wp assets*
 
-##### Get All (most)
+#### Get All (most)
 
 ```
 $ kubectl get all -n stage
 ```
  
-##### Get Pods
+#### Get Pods
 
 ```
 $ kubectl get pods -n stage
 ```
 
-##### Get Services
+#### Get Services
 
 ```
 $ kubectl get services -n stage
 ```      
 
-##### SSH into production pod
+#### SSH into production pod
 
 ```
 $ kubectl exec -it <pod-name> -n stage -- /bin/bash
