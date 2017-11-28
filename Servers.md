@@ -20,7 +20,7 @@ First, after logging into `effortless.technologies@gmail.com`, go to the [Google
 
 Next on the top left, there is a icon with 3 horizontal lines. Click on the icon, and a side menu on the left should pop out. Here, pinned to the top, and the main services of Google Cloud Engine in which we currently employ. 
 
-Click on the `Kubernetes Engine -> Kubernetes Cluster` in the left menu.
+Click on the `Kubernetes Engine -> Kubernetes Clusters` in the left menu.
 
 All active kubernetes clusters should now be visible. Find the cluster named `efftlss-tech`. On the right side, there is button named 'connect'.
 
