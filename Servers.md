@@ -1,8 +1,10 @@
 Currently, we are running the entirety of production on a single GKE cluster. To access the cluster, one must acquire the `effortless.technologies@gmail.com` Google Cloud Engine credentials from a team member. 
 
-The following technologies are currently being used in our production server.
+## Technologies
 
 [Google Cloud Engine](https://cloud.google.com/) | [Google Kubernetes Engine](https://cloud.google.com/kubernetes-engine/docs/) | [Kubernetes](https://kubernetes.io/) | [Stack Driver](https://cloud.google.com/stackdriver/) | [Docker](https://www.docker.com/) ...
+
+## Dependencies
 
 The following CLI tools are required to access the production cluster.
 
