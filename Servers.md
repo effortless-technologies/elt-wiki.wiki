@@ -1,4 +1,4 @@
-Currently, we are running the entirety of production on a single GKE cluster. To access the cluster, one must acquire the `effortless.technologies@gmail.com` Google Cloud Engine credentials from a team member. A small understanding of kubernetes is required to easily use this documentation. Understanding the roles of pods, deployments, and services should suffice to get started. 
+Currently, we are running the entirety of production on a single GKE cluster. To access the cluster, one must acquire the `effortless.technologies@gmail.com` Google Cloud Engine credentials from a team member. A small understanding of kubernetes is required to easily use this documentation. Understanding the roles of pods, deployments, and services should suffice to get started.
 
 ## Technologies
 
@@ -34,8 +34,16 @@ The controlling the kubernetes cluster is done via the `kubeclt` CLI. The same s
 
 ##### Namespaces
 
+Currently, all production server processes are in the `stage` namespace.
+
 *todo: document.. we are currently using the stage namespace for all wp assets*
 
+##### Get All (most)
+
+```
+$ kubectl get all -n stage
+```
+ 
 ##### Get Pods
 
 ```
