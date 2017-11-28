@@ -48,8 +48,8 @@ $ kubectl get pods -n stage
 $ kubectl get services -n stage
 ```      
 
-### SSH into production pods
+##### SSH into production pod
 
 ```
-
+$ kubeclt exec -it <pod-name> -n stage -- /bin/bash
 ```
