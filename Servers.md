@@ -2,15 +2,21 @@ Currently, we are running the entirety of production on a single GKE cluster. To
 
 ## Technologies
 
+----------------------------
+
 [Google Cloud Engine](https://cloud.google.com/) | [Google Kubernetes Engine](https://cloud.google.com/kubernetes-engine/docs/) | [Kubernetes](https://kubernetes.io/) | [Stack Driver](https://cloud.google.com/stackdriver/) | [Docker](https://www.docker.com/) ...
 
 ## Dependencies
+
+----------------------------
 
 The following CLI tools are required to access the production cluster.
 
 [gcloud](https://cloud.google.com/sdk/downloads) | [kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl/) *todo: more info is most likely needed to help guide a dev into authenticating with gcloud*
 
 ## Architecture
+
+----------------------------
 
 *todo: incomplete.. need to tastefully explain differences between cluster architecture and VMs*
 
