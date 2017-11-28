@@ -32,7 +32,7 @@ Now running the `kubectl proxy` command with verify the previous process worked 
 
 The controlling the kubernetes cluster is done via the `kubeclt` CLI. The same sort of control is also available when using the kubernetes dashboard found via the command `kubeclt proxy` as done above.
 
-#### Namespaces
+##### Namespaces
 
 *todo: document.. we are currently using the stage namespace for all wp assets*
 
