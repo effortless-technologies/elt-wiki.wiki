@@ -2,21 +2,15 @@ Currently, we are running the entirety of production on a single GKE cluster. To
 
 ## Technologies
 
-----------------------------
-
 [Google Cloud Engine](https://cloud.google.com/) | [Google Kubernetes Engine](https://cloud.google.com/kubernetes-engine/docs/) | [Kubernetes](https://kubernetes.io/) | [Stack Driver](https://cloud.google.com/stackdriver/) | [Docker](https://www.docker.com/) ...
 
 ## Dependencies
-
-----------------------------
 
 The following CLI tools are required to access the production cluster.
 
 [gcloud](https://cloud.google.com/sdk/downloads) | [kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl/) *todo: more info is most likely needed to help guide a dev into authenticating with gcloud*
 
 ## Architecture
-
-----------------------------
 
 *todo: incomplete.. need to tastefully explain differences between cluster architecture and VMs*
 
@@ -32,7 +26,27 @@ All active kubernetes clusters should now be visible. Find the cluster named `ef
 
 Click on the `connect` button and a sub menu pops up. Run the `glcoud ...` command in a terminal, and you should now be connected to the `effortless.technologies@gmail.com` Google Cloud Platform account.
 
-Now running the `kubectl proxy` command with verify the previous process worked as expected. Once running, visit `localhost:8001/ui` and you can now see the kubernetes cluster.    
+Now running the `kubectl proxy` command with verify the previous process worked as expected. Once running, visit `localhost:8001/ui` and you can now see the kubernetes cluster.
+
+### Introduction to using kubectl
+
+The controlling the kubernetes cluster is done via the `kubeclt` CLI. The same sort of control is also available when using the kubernetes dashboard found via the command `kubeclt proxy` as done above.
+
+#### Namespaces
+
+*todo: document.. we are currently using the stage namespace for all wp assets*
+
+##### Get Pods
+
+```
+$ kubectl get pods -n stage
+```
+
+##### Get Services
+
+```
+$ kubectl get services -n stage
+```      
 
 ### SSH into production pods
 
