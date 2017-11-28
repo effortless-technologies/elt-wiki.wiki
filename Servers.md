@@ -28,7 +28,7 @@ Click on the `connect` button and a sub menu pops up. Run the `glcoud ...` comma
 
 Now running the `kubectl proxy` command with verify the previous process worked as expected. Once running, visit `localhost:8001/ui` and you can now see the kubernetes cluster.
 
-### Introduction to using kubectl
+### Using Cluster
 
 The controlling the kubernetes cluster is done via the `kubeclt` CLI. The same sort of control is also available when using the kubernetes dashboard found via the command `kubeclt proxy` as done above.
 
