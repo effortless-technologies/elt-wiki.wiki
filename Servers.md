@@ -1,4 +1,4 @@
-Currently, we are running the entirety of production on a single GKE cluster. To access the cluster, one must acquire the `effortless.technologies@gmail.com` Google Cloud Engine credentials from a team member. 
+Currently, we are running the entirety of production on a single GKE cluster. To access the cluster, one must acquire the `effortless.technologies@gmail.com` Google Cloud Engine credentials from a team member. A small understanding of kubernetes is required to easily use this documentation. Understanding the roles of pods, deployments, and services should suffice to get started. 
 
 ## Technologies
 
