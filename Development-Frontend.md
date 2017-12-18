@@ -42,4 +42,4 @@ $ docker-compose.yaml
 $ php -S localhost:3000
 ```
 
-3. Visit [](localhost:3000) and Marketplace should be running.
+3. Visit [localhost:3000](localhost:3000) and Marketplace should be running.
