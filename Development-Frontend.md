@@ -28,7 +28,7 @@ $ docker-compose up --build
 $ php -S localhost:3000
 ```
 
-7. Visit (localhost:3000) and Marketplace should be running.
+7. Visit http://localhost:3000 and Marketplace should be running.
 
 ## Upping Development Environment
 
