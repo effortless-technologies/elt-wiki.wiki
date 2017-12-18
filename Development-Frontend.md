@@ -18,7 +18,7 @@ $ cd elt-marketplace-wp
 
 4. Up the DB with the following command.
 ```
-$ docker-compose.yaml
+$ docker-compose up --build
 ```
 
 5. Import the database using what tool makes sense. It is suggested to use [Sequel Pro](https://sequelpro.com/) for OSX users. To connect to the db, find credentials in the wp-config.php retrieved from fellow developer. The DB will be persistent, so use this once.
