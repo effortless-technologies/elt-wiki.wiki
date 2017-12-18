@@ -1,5 +1,29 @@
-When developing the UI components, which are entirely Wordpress right now, we must set up a local environment to make changes in parallel with API changes. To setup Wordpress locally, follow the instructions [here](https://skillcrush.com/2015/04/14/install-wordpress-mac/).
+## Dependencies
 
-After following the tutorial, one must change the DB settings in the `wp-admin.php` to the development settings. The development settings can be found [here](http://localhost:8888/MAMP/?language=English). (Pending that you kept the default ports when setting up the local environment)
+[Docker]https://docs.docker.com/docker-for-mac/install/) | [Docker](https://docs.docker.com/compose/install/) (installed with Docker on OSX)
 
-Next, create a user name and password. These credentials will be used for your local environment from now on. After making credentials, Wordpress will setup the DB.
+## Upping Development Environment
+
+After installing dependencies, clone repository with and cd into repo.
+```
+$ git clone git@github.com:effortless-technologies/elt-marketplace-wp.git
+$ cd elt-marketplace-wp
+```
+
+Before upping DB and WP, developer must geting `wp-config.php` from a fellow developer.
+
+Up the DB with the following command.
+```
+$ docker-compose.yaml
+```
+
+Import the database using what tool makes sense. It is suggested to use [Sequel Pro]
+(https://sequelpro.com/) for OSX users. To connect to the db, find credentials in the wp-config.php retrieved from fellow developer.
+
+Up WP with the following command. Port `3000` must be used.
+```
+$ php -S localhost:3000
+```
+
+Visit (localhost:3000) and Marketplace should be running.
+
