@@ -1,6 +1,6 @@
 ## Dependencies
 
-[Docker](https://docs.docker.com/docker-for-mac/install/) | [Docker](https://docs.docker.com/compose/install/) (installed with Docker on OSX)
+[Docker](https://docs.docker.com/docker-for-mac/install/) | [Docker Compose](https://docs.docker.com/compose/install/) (installed with Docker on OSX)
 
 ## Installing Development Environment
 
