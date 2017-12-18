@@ -24,7 +24,7 @@ $ docker-compose.yaml
 5. Import the database using what tool makes sense. It is suggested to use [Sequel Pro]
 (https://sequelpro.com/) for OSX users. To connect to the db, find credentials in the wp-config.php retrieved from fellow developer. The DB will be persistent, so use this once.
 
-6. Up WP with the following command. Port `3000` must be used.
+6. Open a new terminal window and up WP with the following command. Port `3000` must be used.
 ```
 $ php -S localhost:3000
 ```
@@ -38,9 +38,9 @@ $ php -S localhost:3000
 $ docker-compose.yaml
 ```
 
-2. Up WP with the following command. Port `3000` must be used.
+2. Open a new terminal window and up WP with the following command. Port `3000` must be used.
 ```
 $ php -S localhost:3000
 ```
 
-Visit (localhost:3000) and Marketplace should be running.
+3. Visit (localhost:3000) and Marketplace should be running.
