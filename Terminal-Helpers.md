@@ -1,8 +1,9 @@
-"<something_string>" represents a variable in with the programmer is supposed to distinguish on their own whether they make it up, or is copied and pasted from the internet. For example, a github repository link. 
+**Notes**
+*"<something_string>" represents a variable in with the programmer is supposed to distinguish on their own whether they make it up, or is copied and pasted from the internet. For example, a github repository link.( 
 
 ## Bash
 
-*For the instructions. the left: is the name of the command. The :right is the equivalent action in finder*
+*For the details. the left: is the name of the command. The :right is the equivalent action in finder*
 
 List: all contents in 
 ```
@@ -21,6 +22,9 @@ $ cd <directory_name>
 *note: to cd to the home folder, simply run `cd`*
 
 ## Git
+
+*For the details. the left: is the name of the command.
+
 Status:
 ```
 $ git status
