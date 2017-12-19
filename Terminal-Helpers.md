@@ -1,4 +1,5 @@
 **Notes**
+
 *"<something_string>" represents a variable in with the programmer is supposed to distinguish on their own whether they make it up, or is copied and pasted from the internet. For example, a github repository link.* 
 
 ## Bash
