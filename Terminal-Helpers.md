@@ -1,4 +1,4 @@
-## Basic Bash
+## Bash
 
 List: all contents in 
 ```
