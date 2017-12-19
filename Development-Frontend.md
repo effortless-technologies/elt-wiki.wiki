@@ -1,4 +1,4 @@
-*These instructions have only been tested on OS X*
+*These instructions have only been tested on OS X. Some links in the DB needed to be changed to localhost*
 
 ## Dependencies
 
