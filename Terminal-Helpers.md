@@ -1,4 +1,8 @@
+"<something_string>" represents a variable in with the programmer is supposed to distinguish on their own whether they make it up, or is copied and pasted from the internet. For example, a github repository link. 
+
 ## Bash
+
+*For the instructions. the left: is the name of the command. The :right is the equivalent action in finder*
 
 List: all contents in 
 ```
