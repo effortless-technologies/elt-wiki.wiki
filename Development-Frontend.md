@@ -34,7 +34,7 @@ $ php -S localhost:3000
 
 1. Up the DB with the following command.
 ```
-$ docker-compose.yaml
+$ docker-compose up --build
 ```
 
 2. Open a new terminal window and up WP with the following command. Port `3000` must be used.
