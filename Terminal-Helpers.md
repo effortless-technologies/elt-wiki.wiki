@@ -6,7 +6,7 @@
 
 *For the details. the left: is the name of the command. The :right is the equivalent action in finder*
 
-List: all contents in 
+List: all contents in a folder
 ```
 $ ls
 ```
