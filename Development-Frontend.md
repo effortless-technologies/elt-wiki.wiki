@@ -23,7 +23,7 @@ $ docker-compose up --build
 
 5. Import the database using what tool makes sense. It is suggested to use [Sequel Pro](https://sequelpro.com/) for OSX users. To connect to the db, find credentials in the wp-config.php retrieved from fellow developer. The DB will be persistent, so use this once.
 
-6. Open a new terminal window and up WP with the following command. Port `3000` must be used.
+6. Open a new terminal window and `cd` into the WP source folder. Up WP with the following command. Port `3000` must be used.
 ```
 $ php -S localhost:3000
 ```
@@ -37,7 +37,7 @@ $ php -S localhost:3000
 $ docker-compose up --build
 ```
 
-2. Open a new terminal window and up WP with the following command. Port `3000` must be used.
+6. Open a new terminal window and `cd` into the WP source folder. Up WP with the following command. Port `3000` must be used.
 ```
 $ php -S localhost:3000
 ```
