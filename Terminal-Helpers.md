@@ -22,8 +22,6 @@ Status:
 $ git status
 ```
 
-cd`*
-
 Current branch:
 ```
 $ git branch
