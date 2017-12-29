@@ -43,3 +43,6 @@ $ php -S localhost:3000
 ```
 
 3. Visit http://localhost:3000 and Marketplace should be running.
+
+## Testing User
+TODO: add creds and details on how to use the test user
