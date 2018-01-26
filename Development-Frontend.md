@@ -45,17 +45,17 @@ $ php -S localhost:3000
 3. Visit http://localhost:3000 and Marketplace should be running.
 
 ## Pulling down branch from remote to local
-See what branch your local machine is one
+See what branch your local environment is on.
 ```
 $ git branch
 ```
 
-Fetch remote branches.
+Fetch remote branches and add them to your local environemnt.
 ```
 $ git fetch
 ```
 
-Change to working branch that was fetched.
+Change to working branch to one that was fetched.
 ```
 $ git checkout <branch_name>
 ```
@@ -72,6 +72,7 @@ $ git log
 
 Then compare the commit history returned in the terminal with those on the remote branch [here](https://github.com/effortless-technologies/elt-marketplace-wp/commits/master). Ensure that the branch being views on github is the same as remote. `git branch`
 
+Find more information on git (here)[http://rogerdudler.github.io/git-guide/].
 
 ## Test User
 TODO: add creds and details on how to use the test user
