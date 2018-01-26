@@ -44,7 +44,7 @@ $ php -S localhost:3000
 
 3. Visit http://localhost:3000 and Marketplace should be running.
 
-## Pulling Down Remote Branch for Q/A
+## Pulling Down Remote Branches for Q/A
 You can find terminal helpers docs here from navigating the OS file structure [here](https://github.com/effortless-technologies/elt-wiki/wiki/Terminal-Helpers)
 
 See what branch your local environment is on.
