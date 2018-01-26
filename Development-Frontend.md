@@ -65,5 +65,13 @@ If newly made changes were created pushed to remote, to pull them down from remo
 $ git pull
 ```
 
+To ensure that remote changes were pulled from the remote repo to the local environment, use
+```
+$ git log
+```
+
+Then compare the commit history returned in the terminal with those on the remote branch [here](https://github.com/effortless-technologies/elt-marketplace-wp/commits/master).
+
+
 ## Test User
 TODO: add creds and details on how to use the test user
