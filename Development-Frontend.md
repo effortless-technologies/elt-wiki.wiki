@@ -37,7 +37,7 @@ $ php -S localhost:3000
 $ docker-compose up --build
 ```
 
-6. Open a new terminal window and `cd` into the WP source folder. Up WP with the following command. Port `3000` must be used.
+2. Open a new terminal window and `cd` into the WP source folder. Up WP with the following command. Port `3000` must be used.
 ```
 $ php -S localhost:3000
 ```
