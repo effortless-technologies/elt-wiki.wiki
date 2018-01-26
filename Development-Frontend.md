@@ -44,7 +44,7 @@ $ php -S localhost:3000
 
 3. Visit http://localhost:3000 and Marketplace should be running.
 
-## Pulling down branch from remote to local
+## Pulling Down Remote Branch for Q/A
 See what branch your local environment is on.
 ```
 $ git branch
