@@ -47,22 +47,22 @@ $ php -S localhost:3000
 ## Pulling down branch from remote to local
 See what branch your local machine is one
 ```
-git branch
+$ git branch
 ```
 
 Fetch remote branches.
 ```
-git fetch
+$ git fetch
 ```
 
 Change to working branch that was fetched.
 ```
-git checkout <branch_name>
+$ git checkout <branch_name>
 ```
 
 If newly made changes were created pushed to remote, to pull them down from remote origin to local environment.
 ```
-git pull
+$ git pull
 ```
 
 ## Test User
