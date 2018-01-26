@@ -67,12 +67,12 @@ If newly made changes were created pushed to remote, to pull them down from remo
 $ git pull
 ```
 
-To ensure that remote changes were pulled from the remote repo to the local environment, use
+To ensure that remote changes were pulled from the remote repo to the local environment, use:
 ```
 $ git log
 ```
 
-Another way to ensure that the local branch is the same as the remote branch is.
+Another way to ensure that the local branch is the same as the remote branch is:
 ```
 $ git diff <local branch> origin/<remote branch>
 ```
