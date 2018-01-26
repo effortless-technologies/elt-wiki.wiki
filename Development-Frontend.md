@@ -72,11 +72,11 @@ $ git log
 
 Another way to ensure that the local branch is the same as the remote branch is.
 ```
-git diff <local branch> origin/<remote branch>
+$ git diff <local branch> origin/<remote branch>
 ```
 For example:
 ```
-git diff master origin/master
+$ git diff master origin/master
 ```
 
 Then compare the commit history returned in the terminal with those on the remote branch [here](https://github.com/effortless-technologies/elt-marketplace-wp/commits/master). Ensure that the branch being views on github is the same as remote. `git branch`
