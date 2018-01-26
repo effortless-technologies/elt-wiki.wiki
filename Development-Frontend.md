@@ -70,7 +70,7 @@ To ensure that remote changes were pulled from the remote repo to the local envi
 $ git log
 ```
 
-Then compare the commit history returned in the terminal with those on the remote branch [here](https://github.com/effortless-technologies/elt-marketplace-wp/commits/master).
+Then compare the commit history returned in the terminal with those on the remote branch [here](https://github.com/effortless-technologies/elt-marketplace-wp/commits/master). Ensure that the branch being views on github is the same as remote. `git branch`
 
 
 ## Test User
