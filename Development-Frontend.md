@@ -50,17 +50,17 @@ See what branch your local machine is one
 git branch
 ```
 
-Fetch remote branches
+Fetch remote branches.
 ```
 git fetch
 ```
 
-Change to working branch that was fetched
+Change to working branch that was fetched.
 ```
 git checkout <branch_name>
 ```
 
-If newly made changes were created pushed to remote, to pull them down from remote to local
+If newly made changes were created pushed to remote, to pull them down from remote origin to local environment.
 ```
 git pull
 ```
