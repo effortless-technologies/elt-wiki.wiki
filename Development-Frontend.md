@@ -52,7 +52,7 @@ See what branch your local environment is on.
 $ git branch
 ```
 
-Fetch remote branches and add them to your local environemnt.
+Fetch remote branches and add them to your local environment.
 ```
 $ git fetch
 ```
