@@ -11,6 +11,16 @@ Each pull request should represent a feature created in a Pivotal Tracker user s
 ### Start a Pivotal Tracker user story
 ![Start Story](https://image.ibb.co/duAW2m/start_story.png)
 
+### Check current working branch
+```
+git branch
+```
+
+### If on master, pull all changes from the remote repository
+```
+git pull
+```
+
 ### Create a git branch for that particular story
 ```
 git checkout -b <name-of-branch>
