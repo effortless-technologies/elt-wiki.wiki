@@ -1,0 +1,1 @@
+The smartsheet integration is written in Python using the supported `smartsheet-python-sdk`.
