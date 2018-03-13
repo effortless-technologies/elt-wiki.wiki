@@ -84,13 +84,15 @@ more or less a sentence, should reflect what behavior that the pull request impl
 or refactored. The names should also be written in future tense.
 
 A good way to think about it is to use the following sentence below to create the name.
-Do not add the "This PR will" to the actually name, just what comes after.
+Do not add the "This will" to the actually name, just what comes after.
 
-*This PR will ".....(name)""*
+*This PR will ".....(name)"*
 
 For example..
 
-*This PR will "Implement an LED to indicate power in"*
+*This will "Implement an LED to indicate power in"* 
+
+In the body of the pull request, it is nice to have instructions for testing, links to pivotal's stories involved, and any other useful information that may help a code reviewer understand the implementation.
 
 **Create Pull Request**
 ![Create Pull Request](https://image.ibb.co/gQpPNm/create_pr.png)
